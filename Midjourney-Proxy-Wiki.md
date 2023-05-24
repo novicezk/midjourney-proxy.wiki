@@ -1,5 +1,3 @@
-## Midjourney Proxy Wiki
-
 ## 常见问题
 
 ### 1. 调用VARIATION无法获取结果
