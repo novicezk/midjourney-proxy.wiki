@@ -64,7 +64,7 @@
 ### 4. 任务字段说明
 ```json
 {
-    // 动作: IMAGINE（绘图）、UPSCALE（选中放大）、VARIATION（选中变换）、DESCRIBE（图生文）
+    // 动作: IMAGINE（绘图）、UPSCALE（选中放大）、VARIATION（选中变换）、DESCRIBE（图生文）、BLEAND（图片混合）
     "action":"IMAGINE",
     // 任务ID
     "id":"8498455807628990",
