@@ -14,10 +14,5 @@ mj:
 
 ### 4. 任务经常超时
 - 频道中消息处于 `Waiting to start`，可能等待时间较长，可适当修改 mj.queue.timeout-minutes，默认5分钟超时
-- 如果采用bot-wss模式，无法接收错误和原始消息被删除的消息，如果发生该情况，只能等超时处理
+- 查看服务后台日志，是否已打印Midjourney Bot执行完成的日子，打印了但task未完成的情况，请附带相关日志文件提issue
 
-### 5. user-wss模式和bot-wss模式的区别
-- bot-wss无法接收错误和原始消息被删除的消息，无法获取图片变换进度
-- user-wss模式可能会增加账号风险（不确定），支持完善的功能
-- bot-wss需要添加自定义机器人，user-wss不需要
-- 默认user-wss，如果只是个人使用，可改为bot-wss
