@@ -1,4 +1,4 @@
-### 1. 调用VARIATION无法获取结果
+### 1. 调用VARIATION、REROLL无法获取结果
 检查是否开启了remix模式，需要关闭
 
 ### 2. 启动报错 connect time out
@@ -14,5 +14,5 @@ mj:
 
 ### 4. 任务经常超时
 - 频道中消息处于 `Waiting to start`，可能等待时间较长，可适当修改 mj.queue.timeout-minutes，默认5分钟超时
-- 查看服务后台日志，是否已打印Midjourney Bot执行完成的日子，打印了但task未完成的情况，请附带相关日志文件提issue
+- 查看服务后台日志，是否已打印Midjourney Bot执行完成的日志，打印了但task未完成的情况，请附带相关日志文件提issue
 
