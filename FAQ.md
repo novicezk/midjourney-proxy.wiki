@@ -14,5 +14,5 @@ mj:
 
 ### 4. 任务经常超时
 - 频道中消息处于 `Waiting to start`，可能等待时间较长，可适当修改 mj.queue.timeout-minutes，默认5分钟超时
-- 查看服务后台日志，是否已打印Midjourney Bot执行完成的日志，打印了但task未完成的情况，请附带相关日志文件提issue
+- 确认discord中是否使用了自己的的服务器和频道，不要使用mj官方的频道
 
